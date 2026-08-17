@@ -10,6 +10,7 @@ out/
 # Playwright verification scratch.
 test-results/
 playwright-report/
+.asset-work/
 
 # Logs.
 *.log
